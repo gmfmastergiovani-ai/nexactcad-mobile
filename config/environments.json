@@ -1,0 +1,44 @@
+{
+  "development": {
+    "name": "development",
+    "appName": "NexactCAD Mobile (Dev)",
+    "androidPackage": "com.nexact.nexactcad.mobile",
+    "iosBundleIdentifier": "com.nexact.nexactcad.mobile",
+    "apiUrl": "https://api.dev.nexact.com",
+    "cloudUrl": "https://cloud.dev.nexact.com",
+    "publicKey": "replace-with-development-public-key",
+    "logLevel": "debug",
+    "featureFlags": {
+      "experimentalFeatures": true,
+      "remoteTelemetry": false
+    }
+  },
+  "beta": {
+    "name": "beta",
+    "appName": "NexactCAD Mobile Beta",
+    "androidPackage": "com.nexact.nexactcad.mobile",
+    "iosBundleIdentifier": "com.nexact.nexactcad.mobile",
+    "apiUrl": "https://api.beta.nexact.com",
+    "cloudUrl": "https://cloud.beta.nexact.com",
+    "publicKey": "replace-with-beta-public-key",
+    "logLevel": "info",
+    "featureFlags": {
+      "experimentalFeatures": true,
+      "remoteTelemetry": true
+    }
+  },
+  "production": {
+    "name": "production",
+    "appName": "NexactCAD Mobile",
+    "androidPackage": "com.nexact.nexactcad.mobile",
+    "iosBundleIdentifier": "com.nexact.nexactcad.mobile",
+    "apiUrl": "https://api.nexact.com",
+    "cloudUrl": "https://cloud.nexact.com",
+    "publicKey": "replace-with-production-public-key",
+    "logLevel": "warn",
+    "featureFlags": {
+      "experimentalFeatures": false,
+      "remoteTelemetry": true
+    }
+  }
+}
