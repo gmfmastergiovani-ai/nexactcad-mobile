@@ -47,3 +47,7 @@ O preview local usa o último build Web em `http://127.0.0.1:4174`.
 
 Veja [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) para decisões arquiteturais, inicialização e
 estratégia do M02.
+
+Os prompts originais de implementação de M01 a M08 estão preservados em
+[docs/prompts/README.md](docs/prompts/README.md). A presença do prompt não representa confirmação
+de que a respectiva etapa foi implementada.
